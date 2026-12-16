@@ -1,0 +1,14 @@
+# Render Blueprint — ŞİŞMAN v4.4 (ücretsiz plan, önceki sürümlerden ayrı servis)
+services:
+  - type: web
+    name: sisman-online-v44
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
